@@ -1,0 +1,40 @@
+.container {
+    max-width: 400px;
+    margin: 50px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* hide radio buttons */
+input[type="radio"] {
+    display: none;
+}
+
+/* buttons */
+.label-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 10px;
+    border: 2px solid #000;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.label-btn:hover {
+    background: #eee;
+}
+
+/* result box hidden by default */
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+/* show result when radio button is selected */
+#rock:checked ~ .result-rock,
+#paper:checked ~ .result-paper,
+#scissors:checked ~ .result-scissors {
+    display: block;
+}

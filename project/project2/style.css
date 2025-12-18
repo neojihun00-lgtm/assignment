@@ -1,0 +1,88 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        #about{
+            font-size: 20px;
+            justify-content: center;
+            text-align: center;
+            
+        }
+        nav {
+            background-color: #0055a5;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 30px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: #003366;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        .faculty {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .faculty div {
+            background-color: #eef2f7;
+            padding: 15px;
+            border-radius: 5px;
+            width: 200px;
+        }
+
+        form {
+            max-width: 400px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: #003366;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0055a5;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
