@@ -1,95 +1,105 @@
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE EDUCATORS</title>
-    <link rel="stylesheet" href="./style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Royal Hotel</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <nav class="navbar navbar-expand-lg bg-body-tertiary bg-primary-subtle">
-  <div class="container-fluid">
-    <a class="navbar-brand text-dark fs-6 " href="#">THE EDUCATORS</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarText">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0   text-secondary-emphasis ">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Our Faculty</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Admission</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contact</a>
-        </li>
-      </ul>
-      <span class="navbar-text">
-       +92 42 111 777 800
-      </span>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div id ="name" class="logo">Royal Hotel</div>
+            <div class="nav-links">
+                 <a href="#home">Home</a>
+                <a href="#room-types">Rooms</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#booking" class="booking-btn">Booking</a>
+                <a href="#contact-info">Contact</a>
+               
+            </div>
+        </nav>
+    </header>
+    <section id="home">
+        <div class="img1">
+      <!--- <img src="hotels bg.jpg" height="800px" width="1200px">-->
+        <div class="overlay-text">
+           <p>"Welcome to Royal Hotel<br>Where elegance meets comfort"</p>
+        </div>
     </div>
-  </div>
-</nav>
+    </section>
     
-         <!--<h1 class="h1">THE EDUCATORS</h1>
-         <nav>
-            <a href="#home">Home</a>
-            <a href="#departments">Departments</a>
-            <a href="#faculty">Our Faculty</a>
-            <a href="#admission">Admission</a>
-         </nav>
-    </div>-->
-  
-   <section id="introduction">
-        <h1>Welcome to Our School</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
-    </section>
+   
 
-    <!-- Departments or programs list -->
-    <section id="departments">
-        <h2 class="h2">Departments or Programs</h2>
-        <ul>
-            <li><a>Computer Science</a></li>
-            <li><a>Mathematics</a></li>
-            <li><a>Physics</a></li>
-            <li>Chemistry</li>
-            <li>Biology</li>
-        </ul>
-    </section>
-
-    <!-- Faculty section with photos -->
-    <section id="faculty">
-        <h2 id="h2">Meet Our Faculty</h2>
-        <div class="faculty-member">
-            <img src="faculty1.jpg" alt="Faculty Member 1">
-            <h3>John Doe</h3>
-            <p>Professor of Computer Science</p>
-        </div>
-        <div class="faculty-member">
-            <img src="faculty2.jpg" alt="Faculty Member 2">
-            <h3>Jane Smith</h3>
-            <p>Professor of Mathematics</p>
+    <!-- Room Types Section -->
+    <section id="room-types">
+        <h2 class="h2">Our Room Types</h2>
+        <div class="room-grid">
+            <div class="room-card">
+                <img src="deluxe.image.jpg"">                                      
+                <h3 id="room1" class="room1">Deluxe Room</h3>
+                <p class="p1"> Our Deluxe Room offers a perfect blend of comfort and style. Designed with modern interiors, it features a cozy bed, ample space, and a clean, relaxing atmosphere. Ideal for guests who want extra comfort and a pleasant stay.</p>
+            </div>
+            <div class="room-card">
+                <img src="Suite Room.jpg" alt="Room Image">
+                <h3 id="room2" class="room2">Suite Room</h3>
+                <p class="p2">Our Suite Room is spacious, stylish, and designed for comfort. It has a cozy bedroom and a separate sitting area where you can relax. With modern amenities, soft lighting, and a calm atmosphere, the Suite Room is perfect for guests who want a special and comfortable stay.</p>
+            </div>
+            <div class="room-card">
+                <img src="Standard Room.webp""        >                                      
+                <h3 id="room3" class="room3">Standard Room</h3>
+                <p class="p3">Our Standard Room is simple, clean, and comfortable. It has a cozy bed, fresh linens, and all the basic amenities you need for a pleasant stay. Perfect for travelers who want a relaxed and affordable room without giving up comfort.</p>
+            </div>
         </div>
     </section>
 
-    <!-- Admission form -->
-    <section id="admission">
-        <h2>Admission Form</h2>
-        <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name"><br><br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email"><br><br>
-            <label for="phone">Phone:</label>
-            <input type="tel" id="phone" name="phone"><br><br>
-            <input type="submit" value="Submit">
-        </form>
+    <!-- Testimonials Section-->
+    <section id="testimonials">
+        <h2 class="test">What Our Guests Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="testi1">Royal Hostel offers a comfortable and welcoming environment that truly feels like home. The rooms are clean, the facilities are well maintained, and the staff is always helpful and friendly.</p>
+                <h3>John Doe</h3>
+            </div>
+            <div class="testimonial-card">
+                <p class="testi2">My stay at Royal Hostel was a great experience. The atmosphere is peaceful, the management is responsive, and everything is well organized. I would definitely recommend it to anyone looking for a reliable and comfortable place to stay.</p>
+                <h3>Jane Smith</h3>
+            </div>
+        </div>
     </section>
-     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--Booking Form-->
+    <section id="booking">
+    <h2 class="book">Book Your Stay</h2>
+    <form id="bookingForm" class="booking-form">
+        <input type="text" name="full name" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <select required>
+            <option value="">Select Room Type</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+            <option>Standard Room</option>
+        </select>
+        <input type="date" required> 
+        <button type="submit">Confirm Booking</button>
+    </form>
+</section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div id="contact-info">
+            <h3 class="contact">Contact Us</h3>
+            <p> Email: royalhostel@gmail.com</p>
+            <p>Phone : +92 123 4567890</p>
+            <p>Address: 123 Main St, Karachi, Pakistan</p>
+            <p class="copy">&copy; 2025 |Royal Hotel| All rights reserved.</p>
+            </div>
+            
+                
+           
+            
+    </footer>
+    
+
 </body>
 </html>
