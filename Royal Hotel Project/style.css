@@ -67,19 +67,19 @@ header nav .logo {
 .p1{
     
     text-align: justify;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family:'Times New Roman', Times, serif;
     font-size: 20px;
 }
 .p2{ 
     
     text-align: justify;
-   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-family:'Times New Roman', Times, serif;
     font-size: 20px;
 }
 .p3{
     
     text-align: justify;
-   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-family:'Times New Roman', Times, serif;;
     font-size: 20px;
 }
 
@@ -145,13 +145,13 @@ header nav a {
 }
 .testi1{
     text-align: justify;
-  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-family:'Times New Roman', Times, serif;
     font-size: 20px;
     color: black;
 }
 .testi2{
     text-align: justify;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Times New Roman', Times, serif;;
     font-size: 20px;
     color: black;
 }
